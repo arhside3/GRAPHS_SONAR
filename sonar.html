@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Filatov Sonar</title>
+    <link rel="stylesheet" href="static/sonar.css">
+    <link rel="stylesheet" href="static/buttons.css">
+</head>
+<body>
+    <div class="toolbar">
+        <button class="toggle-button active" title="Start/Stop"></button>
+        <select title="Zoom">
+        <option>50%</option>
+        </select>
+
+        <select title="Volume">
+        <option>25dB</option>
+        </select>
+
+        <select title="Bandwidth">
+        <option>10M</option>
+        </select>
+
+        <select title="Mode">
+        <option>Med</option>
+        </select>
+
+        <div class="red-circle"></div>
+    
+        <select title="Frequency">
+        <option>800kHz</option>
+        </select>
+    </div>
+    <div class="main-content">
+        <div class="sonar-display">
+            <div class="circle">
+                <div class="line vert"></div>
+                <div class="line horiz">
+                    <div class="depth">
+                        <span style="font-size: 10px; color: rgb(114, 114, 114)">150</span>
+                        <span style="font-size: 10px; color: rgb(114, 114, 114)">112.5</span>
+                        <span style="font-size: 10px; color: rgb(114, 114, 114)">75</span>
+                        <span style="font-size: 10px; color: rgb(114, 114, 114)">37.5</span>
+                    </div>
+                </div>
+                <div class="circle-inner level1"></div>
+                <div class="circle-inner level2"></div>
+                <div class="circle-inner level3"></div>
+            </div>
+            </div>
+        </div>
+    
+    <div class="gradient-column"></div>
+    <script src="src/sonar.js"></script>
+</body>
+</html>

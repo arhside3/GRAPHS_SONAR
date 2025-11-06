@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filatov Depth</title>
+    <link rel="stylesheet" href="static/depth.css">
+    <link rel="stylesheet" href="static/buttons-depth.css">
+</head>
+<body>
+    <div class="container-buttons">
+    <div class="depth">Depth (Meters)</div>
+    <div class="altitude">Altitude (Meters)</div>
+    <div class="box" title="Depth (Meters)">
+        N/A
+    </div>
+    <div class="box smaller" title="Altitude (Meters)">
+        N/A
+    </div>
+
+    <div class="table-container" title="Data Table">
+        <table>
+        <thead>
+            <tr>
+            <th>Local V\O\S (m/s)</th>
+            <th>Mean Density</th>
+            <th>Salinity (psu)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            </tr>
+        </tbody>
+        <thead>
+            <tr>
+            <th>Para (mbar)</th>
+            <th>Local Density</th>
+            <th>Temp (°C)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            </tr>
+        </tbody>
+        </table>
+    </div>
+</div>
+    <div class="container" style="margin-top: 150px;">
+                
+        <div class="legend">
+            <div class="legend-item">
+                <span>C</span>
+                <div class="legend-color point-c"></div>
+            </div>
+            <div class="legend-item">
+                <span>T</span>
+                <div class="legend-color point-t"></div>
+
+            </div>
+            <div class="legend-item">
+                <span>P</span>
+                <div class="legend-color point-p"></div>
+            </div>
+            <div class="legend-item">
+                <span>B</span>
+                <div class="legend-color point-b"></div>
+                
+            </div>
+        </div>
+        
+        <div class="chart-container">
+            <div class="chart-grid">
+
+            </div>
+            <div class="chart-content">
+
+            </div>
+            
+            <div class="axis-time">
+                <div class="axis-values-time">
+                    <span>00:00:30</span>
+                    <span>00:01:00</span>
+                    <span>00:01:30</span>
+                    <span>00:02:00</span>
+                    <span>00:02:30</span>
+                    <span>00:03:00</span>
+                    <span>00:03:30</span>
+                    <span>00:04:00</span>
+                    <span>00:04:30</span>
+                </div>
+                <div class="axis-label-time">Время</div>
+            </div>
+            
+            <div class="axis-meters">
+                <div class="axis-label-meters">Метры</div>
+                <div class="axis-values-meters">
+                    <span>0</span>
+                    <span>10</span>
+                    <span>20</span>
+                    <span>30</span>
+                    <span>40</span>
+                    <span>50</span>
+                    <span>60</span>
+                    <span>70</span>
+                    <span>80</span>
+                    <span>90</span>
+                    <span>100</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="src/depth.js"></script>
+</body>
+</html>

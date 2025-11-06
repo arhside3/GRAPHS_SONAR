@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сонар с полукругами</title>
+    <link rel="stylesheet" href="static/horiz-sonar.css">
+    <link rel="stylesheet" href="static/buttons.css">
+</head>
+<body>
+    <div class="toolbar">
+        <button class="toggle-button active" title="Start/Stop"></button>
+        <select title="Zoom">
+        <option>50%</option>
+        </select>
+
+        <select title="Volume">
+        <option>25dB</option>
+        </select>
+
+        <select title="Bandwidth">
+        <option>10M</option>
+        </select>
+
+        <select title="Mode">
+        <option>Med</option>
+        </select>
+
+        <div class="red-circle"></div>
+    
+        <select title="Frequency">
+        <option>800kHz</option>
+        </select>
+    </div>
+    <div class="main-content">
+        <div class="sonar-display">
+            <div class="circle">
+                <div class="circle-inner level0"></div>
+                <div class="circle-inner level1"></div>
+                <div class="circle-inner level2"></div>
+                <div class="circle-inner level3"></div>
+                
+                <div class="line vert"></div>
+                <div class="line horiz-one"></div>
+                <div class="line horiz-two"></div>
+                
+                <div class="depth-label depth-0">0m</div>
+                <div class="depth-label depth-25">25m</div>
+                <div class="depth-label depth-50">50m</div>
+                <div class="depth-label depth-75">75m</div>
+                <div class="depth-label depth-100">100m</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

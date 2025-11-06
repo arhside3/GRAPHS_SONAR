@@ -1,0 +1,114 @@
+.container-buttons {
+    display: flex;
+    gap: clamp(5px, 1vw, 15px);
+    align-items: center;
+    flex-wrap: wrap;
+    position: relative;
+    margin-top: 20px;
+}
+
+.box {
+    background: black;
+    color: #a0a0a0;
+    font-weight: 700;
+    font-size: clamp(16px, 2vw, 20px);
+    width: clamp(150px, 18vw, 180px);
+    height: clamp(40px, 6vh, 50px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #bcbe78;
+    box-sizing: border-box;
+    position: relative;
+    margin-top: 65px;
+    left: 5%;
+}
+
+.box.smaller {
+    width: clamp(100px, 12vw, 120px);
+}
+
+.table-container {
+    position: absolute;
+    display: inline-block;
+    top: 5%;
+    left: 60%;
+    right: 5%;
+    max-width: 35%;
+}
+
+table {
+    border-collapse: collapse;
+    font-size: clamp(10px, 1.2vw, 14px);
+    border-spacing: 0;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #444;
+    padding: clamp(2px, 0.5vw, 6px);
+    text-align: center;
+    background: #000000;
+    color: white;
+}
+
+thead th {
+    font-weight: normal;
+    background: #000000;
+    color: #a0a0a0;
+}
+
+tbody td {
+    font-weight: 700;
+    color: #ffffff;
+    background: #1a1a1a;
+}
+
+.depth {
+    position: absolute;
+    left: 5%;
+    font-size: clamp(10px, 1.2vw, 12px);
+    top: 34%;
+    font-family: sans-serif;
+    font-weight: 700;
+    color: #a0a0a0;
+}
+
+.altitude {
+    position: absolute;
+    left: 15.5%;
+    top: 32%;
+    font-size: clamp(10px, 1.2vw, 12px);
+    font-weight: 700;
+    font-family: sans-serif;
+    color: #a0a0a0;
+}
+
+@media (max-width: 768px) {
+    .container-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .box {
+        left: 0;
+        margin-top: 20px;
+        width: 100%;
+        max-width: 200px;
+    }
+    
+    .table-container {
+        position: relative;
+        left: 0;
+        top: 0;
+        max-width: 100%;
+        margin-top: 20px;
+    }
+    
+    .depth, .altitude {
+        position: relative;
+        left: 0;
+        top: 0;
+        margin-bottom: 5px;
+    }
+}

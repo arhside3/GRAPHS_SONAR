@@ -1,0 +1,268 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    color: white;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.dashboard {
+    display: flex;
+    height: 5000px;
+}
+
+/* Панель управления */
+.control-panel {
+    width: 250px;
+    background: rgba(0, 0, 0, 0.8);
+    padding: 20px;
+    border-right: 1px solid #333;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    backdrop-filter: blur(10px);
+}
+
+.control-panel h2 {
+    color: #4fc3f7;
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 1.2em;
+}
+
+.app-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.app-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 15px;
+    background: rgba(76, 201, 240, 0.1);
+    border: 1px solid #4cc9f0;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+.app-btn:hover {
+    background: rgba(76, 201, 240, 0.2);
+    transform: translateX(5px);
+}
+
+.app-btn.active {
+    background: rgba(76, 201, 240, 0.3);
+    box-shadow: 0 0 15px rgba(76, 201, 240, 0.5);
+}
+
+.app-icon {
+    font-size: 16px;
+}
+
+.layout-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.layout-btn {
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid #555;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.layout-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.workspace {
+    flex: 1;
+    position: relative;
+    background: #0a0a1a;
+    overflow: hidden;
+}
+
+.app-window {
+    position: absolute;
+    background: #1a1a2e;
+    border: 1px solid #333;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    min-width: 1500px;
+    min-height: 800px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    resize: both;
+    transform: scale(0.6);
+    transform-origin: top left;
+    cursor: move;
+}
+
+.window-header {
+    background: linear-gradient(135deg, #2a2a4e 0%, #1a1a3e 100%);
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #333;
+    cursor: move;
+    user-select: none;
+    cursor: move;
+}
+
+.window-title {
+    font-weight: bold;
+    color: #4fc3f7;
+}
+
+.window-controls {
+    display: flex;
+    gap: 5px;
+    cursor: move;
+}
+
+.window-controls button {
+    width: 20px;
+    height: 20px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.minimize-btn {
+    background: #ffb74d;
+    color: black;
+}
+
+.maximize-btn {
+    background: #4caf50;
+    color: white;
+}
+
+.close-btn {
+    background: #f44336;
+    color: white;
+}
+
+.window-content {
+    flex: 1;
+    overflow: hidden;
+}
+
+.app-frame {
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: white;
+}
+
+.app-window.minimized {
+    height: 40px !important;
+}
+
+.app-window.minimized .window-content {
+    display: none;
+}
+
+.app-window.maximized {
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    resize: none;
+}
+
+.workspace.tiled {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    grid-auto-rows: minmax(300px, 1fr);
+    gap: 10px;
+    padding: 10px;
+    align-items: stretch;
+}
+
+.workspace.tiled .app-window {
+    position: static;
+    width: 100%;
+    height: 100%;
+    resize: none;
+}
+
+.workspace.cascaded .app-window {
+    transform: rotate(0deg);
+    transition: transform 0.3s ease;
+}
+
+.workspace.cascaded .app-window:nth-child(odd) {
+    transform: rotate(1deg);
+}
+
+.workspace.cascaded .app-window:nth-child(even) {
+    transform: rotate(-1deg);
+}
+
+@media (max-width: 768px) {
+    .dashboard {
+        flex-direction: column;
+    }
+    
+    .control-panel {
+        width: 100%;
+        height: auto;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .app-buttons {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .app-btn {
+        flex: 1;
+        min-width: 120px;
+        justify-content: center;
+    }
+    
+    .layout-controls {
+        flex-direction: row;
+    }
+}
+
+.window-controls button {
+    cursor: pointer !important;
+}
+
+.app-window.moving {
+    opacity: 0.8;
+    box-shadow: 0 15px 40px rgba(76, 201, 240, 0.4);
+}
+
+.app-window * {
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+}

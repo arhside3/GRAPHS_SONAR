@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filatov GBO</title>
+    <link rel="stylesheet" href="static/gbo.css">
+    <link rel="stylesheet" href="static/buttons.css">
+</head>
+<body>
+    <div class="gbo-container">
+        <div class="toolbar">
+            <button class="toggle-button active" title="Start/Stop"></button>
+            <select title="Zoom">
+                <option>50%</option>
+            </select>
+
+            <select title="Volume">
+                <option>25dB</option>
+            </select>
+
+            <select title="Bandwidth">
+                <option>10M</option>
+            </select>
+
+            <select title="Mode">
+                <option>Med</option>
+            </select>
+
+            <div class="red-circle"></div>
+        
+            <select title="Frequency">
+                <option>800kHz</option>
+            </select>
+        </div>
+        
+        <div class="main-container">
+            <div class="grid-container" id="gridContainer"></div>
+            <div class="line vert"></div>
+            <div class="line horiz">
+                <div class="axis-labels">
+                    <div class="minus-values-horiz">
+                        <span>-6</span>
+                        <span>-5</span>
+                        <span>-4</span>
+                        <span>-3</span>
+                        <span>-2</span>
+                        <span>-1</span>
+                    </div>
+                    <div class="plus-values-horiz">
+                        <span>1</span>
+                        <span>2</span>
+                        <span>3</span>
+                        <span>4</span>
+                        <span>5</span>
+                        <span>6</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="legend">
+                <div class="legend-color point-red"></div>
+                <div class="legend-color point-green"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="src/gbo.js"></script>
+</body>
+</html>
